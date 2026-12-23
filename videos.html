@@ -72,16 +72,12 @@
     </section>
 
     <!--
-      TO ADD THE YOUTUBE VIDEO (once Long Form is turned back on):
-      Replace the whole  <div class="longform-placeholder"> ... </div>  below with:
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Documentary title"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen></iframe>
-      VIDEO_ID is the part after "watch?v=" in the YouTube link
-      (youtube.com/watch?v=abc123XYZ  ->  embed/abc123XYZ).
+      LONG FORM VIDEO (YouTube).
+      To swap the video, change the ID after "/embed/" in the iframe below.
+      The ID is the part after "watch?v=" in the YouTube link
+      (youtube.com/watch?v=abc123XYZ  ->  /embed/abc123XYZ).
       For more long-form videos, copy the whole <div class="longform-card"> ... </div> block.
     -->
-    <!-- LONG FORM (YouTube) IS HIDDEN FOR NOW. To show it again, delete this line and the line that says END LONG FORM below.
     <section class="video-group" id="long-form">
       <div class="video-group-header">
         <h2 class="video-group-title">Long Form</h2>
@@ -89,19 +85,13 @@
       </div>
       <div class="longform-list">
         <div class="longform-card">
-          <div class="longform-placeholder">
-            <span class="ph-corner ph-corner--tl"></span>
-            <span class="ph-corner ph-corner--tr"></span>
-            <span class="ph-corner ph-corner--bl"></span>
-            <span class="ph-corner ph-corner--br"></span>
-            <span class="ph-play ph-play--lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <h3 class="longform-title">Documentary</h3>
-            <p class="section-label">Coming Soon</p>
-          </div>
+          <iframe src="https://www.youtube-nocookie.com/embed/dxn36jbMOJU" title="Documentary by Victoria Steffers"
+                  loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen></iframe>
         </div>
       </div>
     </section>
-    END LONG FORM -->
 
     <!-- Call to action -->
     <section class="videos-cta">
